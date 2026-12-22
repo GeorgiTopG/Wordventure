@@ -1,3 +1,15 @@
+# Wordventure — current avatar integration: V3
+
+**Use [v3/README.md](v3/README.md) and [v3/manifest.json](v3/manifest.json) for the latest artwork.**
+
+V3 fixes the wig-like hair fit: each of the 16 hairstyles now uses a naturally tapered front fringe and separate backing behind the face. The 20 male/female presets, 36 gender-specific outfits, independent eyes, and other hats remain unchanged; headphone placement is refined. All IDs, purchases and gender rules are preserved.
+
+Latest visual comparisons: [before/after](v3/previews/before-after.webp) · [all hairstyles](v3/previews/hair-options.webp) · [male roster](v3/previews/male-roster.webp) · [female roster](v3/previews/female-roster.webp).
+
+---
+
+## Archived v2 and v1 art notes (v3 supersedes their renderer)
+
 # Wordventure — current avatar integration
 
 **Use [v2/README.md](v2/README.md) and [v2/manifest.json](v2/manifest.json) for the new game integration.**

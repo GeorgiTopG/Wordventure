@@ -1,0 +1,884 @@
+{
+  "schemaVersion": 3,
+  "rigId": "wordventure-chibi-front-v1",
+  "assetPaths": "repository-root-relative",
+  "canvas": {
+    "width": 512,
+    "height": 768,
+    "neckX": 256,
+    "outfitNeckY": 315,
+    "faceNeckBottomY": 340,
+    "targetSoleY": 710
+  },
+  "layerOrderBackToFront": [
+    "aura",
+    "outfit",
+    "hairBack",
+    "face",
+    "eyes",
+    "hairFront",
+    "hat",
+    "foregroundEffect"
+  ],
+  "faces": [
+    {
+      "id": "shared-face",
+      "name": "Shared Chibi Face",
+      "file": "art/v2/base/shared-face.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    }
+  ],
+  "hair": [
+    {
+      "id": "chestnut-short",
+      "name": "Chestnut Short",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/chestnut-short.webp",
+      "frontFile": "art/v3/hair-front/chestnut-short.webp"
+    },
+    {
+      "id": "chestnut-long",
+      "name": "Chestnut Long",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/chestnut-long.webp",
+      "frontFile": "art/v3/hair-front/chestnut-long.webp"
+    },
+    {
+      "id": "midnight-short",
+      "name": "Midnight Short",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/midnight-short.webp",
+      "frontFile": "art/v3/hair-front/midnight-short.webp"
+    },
+    {
+      "id": "midnight-long",
+      "name": "Midnight Long",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/midnight-long.webp",
+      "frontFile": "art/v3/hair-front/midnight-long.webp"
+    },
+    {
+      "id": "silver-short",
+      "name": "Silver Short",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/silver-short.webp",
+      "frontFile": "art/v3/hair-front/silver-short.webp"
+    },
+    {
+      "id": "silver-long",
+      "name": "Silver Long",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/silver-long.webp",
+      "frontFile": "art/v3/hair-front/silver-long.webp"
+    },
+    {
+      "id": "violet-short",
+      "name": "Violet Short",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/violet-short.webp",
+      "frontFile": "art/v3/hair-front/violet-short.webp"
+    },
+    {
+      "id": "violet-long",
+      "name": "Violet Long",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/violet-long.webp",
+      "frontFile": "art/v3/hair-front/violet-long.webp"
+    },
+    {
+      "id": "rose-short",
+      "name": "Rose Short",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/rose-short.webp",
+      "frontFile": "art/v3/hair-front/rose-short.webp"
+    },
+    {
+      "id": "rose-long",
+      "name": "Rose Long",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/rose-long.webp",
+      "frontFile": "art/v3/hair-front/rose-long.webp"
+    },
+    {
+      "id": "gold-short",
+      "name": "Gold Short",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/gold-short.webp",
+      "frontFile": "art/v3/hair-front/gold-short.webp"
+    },
+    {
+      "id": "gold-long",
+      "name": "Gold Long",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/gold-long.webp",
+      "frontFile": "art/v3/hair-front/gold-long.webp"
+    },
+    {
+      "id": "crimson-short",
+      "name": "Crimson Short",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/crimson-short.webp",
+      "frontFile": "art/v3/hair-front/crimson-short.webp"
+    },
+    {
+      "id": "crimson-long",
+      "name": "Crimson Long",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/crimson-long.webp",
+      "frontFile": "art/v3/hair-front/crimson-long.webp"
+    },
+    {
+      "id": "ice-short",
+      "name": "Ice Short",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/ice-short.webp",
+      "frontFile": "art/v3/hair-front/ice-short.webp"
+    },
+    {
+      "id": "ice-long",
+      "name": "Ice Long",
+      "allowedGenders": [
+        "male",
+        "female"
+      ],
+      "backFile": "art/v3/hair-back/ice-long.webp",
+      "frontFile": "art/v3/hair-front/ice-long.webp"
+    }
+  ],
+  "eyes": [
+    {
+      "id": "amber",
+      "name": "Amber",
+      "file": "art/v2/eyes/amber.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "royal-blue",
+      "name": "Royal Blue",
+      "file": "art/v2/eyes/royal-blue.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "file": "art/v2/eyes/violet.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "crimson",
+      "name": "Crimson",
+      "file": "art/v2/eyes/crimson.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "emerald",
+      "name": "Emerald",
+      "file": "art/v2/eyes/emerald.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "file": "art/v2/eyes/gold.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "ice-blue",
+      "name": "Ice Blue",
+      "file": "art/v2/eyes/ice-blue.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "pink",
+      "name": "Pink",
+      "file": "art/v2/eyes/pink.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    }
+  ],
+  "hats": [
+    {
+      "id": "none",
+      "name": "None",
+      "file": null,
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "cat-ears",
+      "name": "Cat Ears",
+      "file": "art/v2/hats/cat-ears.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "headphones",
+      "name": "Headphones",
+      "file": "art/v3/hats/headphones.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "crown",
+      "name": "Crown",
+      "file": "art/v2/hats/crown.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "tiara",
+      "name": "Tiara",
+      "file": "art/v2/hats/tiara.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "wizard-hat",
+      "name": "Wizard Hat",
+      "file": "art/v2/hats/wizard-hat.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    },
+    {
+      "id": "red-beret",
+      "name": "Red Beret",
+      "file": "art/v2/hats/red-beret.webp",
+      "allowedGenders": [
+        "male",
+        "female"
+      ]
+    }
+  ],
+  "outfits": [
+    {
+      "id": "school-uniform-male",
+      "theme": "school-uniform",
+      "name": "School Uniform (Male)",
+      "gender": "male",
+      "file": "art/v2/outfits/school-uniform-male.webp"
+    },
+    {
+      "id": "school-uniform-female",
+      "theme": "school-uniform",
+      "name": "School Uniform (Female)",
+      "gender": "female",
+      "file": "art/v1/outfits/school-uniform.webp",
+      "legacyV1Id": "school-uniform"
+    },
+    {
+      "id": "blue-hoodie-male",
+      "theme": "blue-hoodie",
+      "name": "Blue Hoodie (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/blue-hoodie.webp",
+      "legacyV1Id": "blue-hoodie"
+    },
+    {
+      "id": "blue-hoodie-female",
+      "theme": "blue-hoodie",
+      "name": "Blue Hoodie (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/blue-hoodie-female.webp"
+    },
+    {
+      "id": "steampunk-explorer-male",
+      "theme": "steampunk-explorer",
+      "name": "Steampunk Explorer (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/steampunk-explorer.webp",
+      "legacyV1Id": "steampunk-explorer"
+    },
+    {
+      "id": "steampunk-explorer-female",
+      "theme": "steampunk-explorer",
+      "name": "Steampunk Explorer (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/steampunk-explorer-female.webp"
+    },
+    {
+      "id": "royal-blue-wizard-male",
+      "theme": "royal-blue-wizard",
+      "name": "Royal Blue Wizard (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/royal-blue-wizard.webp",
+      "legacyV1Id": "royal-blue-wizard"
+    },
+    {
+      "id": "royal-blue-wizard-female",
+      "theme": "royal-blue-wizard",
+      "name": "Royal Blue Wizard (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/royal-blue-wizard-female.webp"
+    },
+    {
+      "id": "red-black-ninja-male",
+      "theme": "red-black-ninja",
+      "name": "Crimson Ninja (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/red-black-ninja.webp",
+      "legacyV1Id": "red-black-ninja"
+    },
+    {
+      "id": "red-black-ninja-female",
+      "theme": "red-black-ninja",
+      "name": "Crimson Ninja (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/red-black-ninja-female.webp"
+    },
+    {
+      "id": "royal-red-armour-male",
+      "theme": "royal-red-armour",
+      "name": "Royal Crimson (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/royal-red-armour.webp",
+      "legacyV1Id": "royal-red-armour"
+    },
+    {
+      "id": "royal-red-armour-female",
+      "theme": "royal-red-armour",
+      "name": "Royal Crimson (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/royal-red-armour-female.webp"
+    },
+    {
+      "id": "ice-winter-male",
+      "theme": "ice-winter",
+      "name": "Ice Winter (Male)",
+      "gender": "male",
+      "file": "art/v2/outfits/ice-winter-male.webp"
+    },
+    {
+      "id": "ice-winter-female",
+      "theme": "ice-winter",
+      "name": "Ice Winter (Female)",
+      "gender": "female",
+      "file": "art/v1/outfits/ice-winter.webp",
+      "legacyV1Id": "ice-winter"
+    },
+    {
+      "id": "cyan-cyberpunk-male",
+      "theme": "cyan-cyberpunk",
+      "name": "Cyan Cyberpunk (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/cyan-cyberpunk.webp",
+      "legacyV1Id": "cyan-cyberpunk"
+    },
+    {
+      "id": "cyan-cyberpunk-female",
+      "theme": "cyan-cyberpunk",
+      "name": "Cyan Cyberpunk (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/cyan-cyberpunk-female.webp"
+    },
+    {
+      "id": "starry-wizard-male",
+      "theme": "starry-wizard",
+      "name": "Starry Wizard (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/starry-wizard.webp",
+      "legacyV1Id": "starry-wizard"
+    },
+    {
+      "id": "starry-wizard-female",
+      "theme": "starry-wizard",
+      "name": "Starry Wizard (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/starry-wizard-female.webp"
+    },
+    {
+      "id": "pink-magical-male",
+      "theme": "pink-magical",
+      "name": "Pink Magical (Male)",
+      "gender": "male",
+      "file": "art/v2/outfits/pink-magical-male.webp"
+    },
+    {
+      "id": "pink-magical-female",
+      "theme": "pink-magical",
+      "name": "Pink Magical (Female)",
+      "gender": "female",
+      "file": "art/v1/outfits/pink-magical-girl.webp",
+      "legacyV1Id": "pink-magical-girl"
+    },
+    {
+      "id": "violet-gothic-male",
+      "theme": "violet-gothic",
+      "name": "Violet Gothic (Male)",
+      "gender": "male",
+      "file": "art/v2/outfits/violet-gothic-male.webp"
+    },
+    {
+      "id": "violet-gothic-female",
+      "theme": "violet-gothic",
+      "name": "Violet Gothic (Female)",
+      "gender": "female",
+      "file": "art/v1/outfits/violet-gothic.webp",
+      "legacyV1Id": "violet-gothic"
+    },
+    {
+      "id": "blue-fairy-male",
+      "theme": "blue-fairy",
+      "name": "Blue Fairy (Male)",
+      "gender": "male",
+      "file": "art/v2/outfits/blue-fairy-male.webp"
+    },
+    {
+      "id": "blue-fairy-female",
+      "theme": "blue-fairy",
+      "name": "Blue Fairy (Female)",
+      "gender": "female",
+      "file": "art/v1/outfits/blue-fairy.webp",
+      "legacyV1Id": "blue-fairy"
+    },
+    {
+      "id": "sailor-male",
+      "theme": "sailor",
+      "name": "Sailor (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/sailor.webp",
+      "legacyV1Id": "sailor"
+    },
+    {
+      "id": "sailor-female",
+      "theme": "sailor",
+      "name": "Sailor (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/sailor-female.webp"
+    },
+    {
+      "id": "red-kimono-male",
+      "theme": "red-kimono",
+      "name": "Crimson Kimono (Male)",
+      "gender": "male",
+      "file": "art/v2/outfits/red-kimono-male.webp"
+    },
+    {
+      "id": "red-kimono-female",
+      "theme": "red-kimono",
+      "name": "Crimson Kimono (Female)",
+      "gender": "female",
+      "file": "art/v1/outfits/red-kimono.webp",
+      "legacyV1Id": "red-kimono"
+    },
+    {
+      "id": "detective-male",
+      "theme": "detective",
+      "name": "Detective (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/detective.webp",
+      "legacyV1Id": "detective"
+    },
+    {
+      "id": "detective-female",
+      "theme": "detective",
+      "name": "Detective (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/detective-female.webp"
+    },
+    {
+      "id": "silver-knight-male",
+      "theme": "silver-knight",
+      "name": "Silver Knight (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/silver-knight.webp",
+      "legacyV1Id": "silver-knight"
+    },
+    {
+      "id": "silver-knight-female",
+      "theme": "silver-knight",
+      "name": "Silver Knight (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/silver-knight-female.webp"
+    },
+    {
+      "id": "violet-neon-male",
+      "theme": "violet-neon",
+      "name": "Violet Neon (Male)",
+      "gender": "male",
+      "file": "art/v1/outfits/violet-neon.webp",
+      "legacyV1Id": "violet-neon"
+    },
+    {
+      "id": "violet-neon-female",
+      "theme": "violet-neon",
+      "name": "Violet Neon (Female)",
+      "gender": "female",
+      "file": "art/v2/outfits/violet-neon-female.webp"
+    },
+    {
+      "id": "celestial-robe-male",
+      "theme": "celestial-robe",
+      "name": "Celestial Robe (Male)",
+      "gender": "male",
+      "file": "art/v2/outfits/celestial-robe-male.webp"
+    },
+    {
+      "id": "celestial-robe-female",
+      "theme": "celestial-robe",
+      "name": "Celestial Robe (Female)",
+      "gender": "female",
+      "file": "art/v1/outfits/celestial-robe.webp",
+      "legacyV1Id": "celestial-robe"
+    }
+  ],
+  "presets": [
+    {
+      "id": "explorer-male",
+      "archetype": "explorer",
+      "name": "Explorer",
+      "gender": "male",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "chestnut-short",
+        "eyeId": "amber",
+        "hatId": "none",
+        "outfitId": "steampunk-explorer-male"
+      }
+    },
+    {
+      "id": "explorer-female",
+      "archetype": "explorer",
+      "name": "Explorer",
+      "gender": "female",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "chestnut-long",
+        "eyeId": "amber",
+        "hatId": "none",
+        "outfitId": "steampunk-explorer-female"
+      }
+    },
+    {
+      "id": "adventurer-male",
+      "archetype": "adventurer",
+      "name": "Adventurer",
+      "gender": "male",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "chestnut-short",
+        "eyeId": "amber",
+        "hatId": "red-beret",
+        "outfitId": "royal-red-armour-male"
+      }
+    },
+    {
+      "id": "adventurer-female",
+      "archetype": "adventurer",
+      "name": "Adventurer",
+      "gender": "female",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "chestnut-long",
+        "eyeId": "amber",
+        "hatId": "red-beret",
+        "outfitId": "royal-red-armour-female"
+      }
+    },
+    {
+      "id": "wizard-male",
+      "archetype": "wizard",
+      "name": "Wizard",
+      "gender": "male",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "silver-short",
+        "eyeId": "ice-blue",
+        "hatId": "wizard-hat",
+        "outfitId": "royal-blue-wizard-male"
+      }
+    },
+    {
+      "id": "wizard-female",
+      "archetype": "wizard",
+      "name": "Wizard",
+      "gender": "female",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "silver-long",
+        "eyeId": "ice-blue",
+        "hatId": "wizard-hat",
+        "outfitId": "royal-blue-wizard-female"
+      }
+    },
+    {
+      "id": "cat-explorer-male",
+      "archetype": "cat-explorer",
+      "name": "Cat Explorer",
+      "gender": "male",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "violet-short",
+        "eyeId": "violet",
+        "hatId": "cat-ears",
+        "outfitId": "violet-gothic-male"
+      }
+    },
+    {
+      "id": "cat-explorer-female",
+      "archetype": "cat-explorer",
+      "name": "Cat Explorer",
+      "gender": "female",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "violet-long",
+        "eyeId": "violet",
+        "hatId": "cat-ears",
+        "outfitId": "violet-gothic-female"
+      }
+    },
+    {
+      "id": "gamer-male",
+      "archetype": "gamer",
+      "name": "Gamer",
+      "gender": "male",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "midnight-short",
+        "eyeId": "ice-blue",
+        "hatId": "headphones",
+        "outfitId": "cyan-cyberpunk-male"
+      }
+    },
+    {
+      "id": "gamer-female",
+      "archetype": "gamer",
+      "name": "Gamer",
+      "gender": "female",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "midnight-long",
+        "eyeId": "ice-blue",
+        "hatId": "headphones",
+        "outfitId": "cyan-cyberpunk-female"
+      }
+    },
+    {
+      "id": "fairy-male",
+      "archetype": "fairy",
+      "name": "Fairy",
+      "gender": "male",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "rose-short",
+        "eyeId": "pink",
+        "hatId": "none",
+        "outfitId": "blue-fairy-male"
+      }
+    },
+    {
+      "id": "fairy-female",
+      "archetype": "fairy",
+      "name": "Fairy",
+      "gender": "female",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "rose-long",
+        "eyeId": "pink",
+        "hatId": "none",
+        "outfitId": "blue-fairy-female"
+      }
+    },
+    {
+      "id": "ninja-male",
+      "archetype": "ninja",
+      "name": "Ninja",
+      "gender": "male",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "crimson-short",
+        "eyeId": "crimson",
+        "hatId": "none",
+        "outfitId": "red-black-ninja-male"
+      }
+    },
+    {
+      "id": "ninja-female",
+      "archetype": "ninja",
+      "name": "Ninja",
+      "gender": "female",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "crimson-long",
+        "eyeId": "crimson",
+        "hatId": "none",
+        "outfitId": "red-black-ninja-female"
+      }
+    },
+    {
+      "id": "princess-male",
+      "archetype": "princess",
+      "name": "Prince",
+      "gender": "male",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "gold-short",
+        "eyeId": "gold",
+        "hatId": "crown",
+        "outfitId": "celestial-robe-male"
+      }
+    },
+    {
+      "id": "princess-female",
+      "archetype": "princess",
+      "name": "Princess",
+      "gender": "female",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "gold-long",
+        "eyeId": "gold",
+        "hatId": "tiara",
+        "outfitId": "celestial-robe-female"
+      }
+    },
+    {
+      "id": "shadow-male",
+      "archetype": "shadow",
+      "name": "Shadow",
+      "gender": "male",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "midnight-short",
+        "eyeId": "violet",
+        "hatId": "none",
+        "outfitId": "violet-neon-male"
+      }
+    },
+    {
+      "id": "shadow-female",
+      "archetype": "shadow",
+      "name": "Shadow",
+      "gender": "female",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "midnight-long",
+        "eyeId": "violet",
+        "hatId": "none",
+        "outfitId": "violet-neon-female"
+      }
+    },
+    {
+      "id": "star-mage-male",
+      "archetype": "star-mage",
+      "name": "Star Mage",
+      "gender": "male",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "ice-short",
+        "eyeId": "ice-blue",
+        "hatId": "wizard-hat",
+        "outfitId": "starry-wizard-male"
+      }
+    },
+    {
+      "id": "star-mage-female",
+      "archetype": "star-mage",
+      "name": "Star Mage",
+      "gender": "female",
+      "defaultAppearance": {
+        "faceId": "shared-face",
+        "hairId": "ice-long",
+        "eyeId": "ice-blue",
+        "hatId": "tiara",
+        "outfitId": "starry-wizard-female"
+      }
+    }
+  ],
+  "rules": {
+    "genderValues": [
+      "male",
+      "female"
+    ],
+    "outfitGenderMustExactlyMatchPresetGender": true,
+    "outfitArchetypeRestriction": null,
+    "allHairEyesAndHatsAvailableForBothGenders": true,
+    "ownershipRequiredForEquip": true,
+    "classicV1HeadsAreLegacy": true,
+    "suggestionsAreNotEntitlements": true,
+    "hairUsesTwoSynchronizedLayers": true,
+    "legacyV2SingleLayerHairIsDeprecated": true
+  },
+  "assetRevision": "v3-native-hairline"
+}
