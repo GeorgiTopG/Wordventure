@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "rigId": "wordventure-chibi-front-v1",
+  "assetBase": "art/v1/",
+  "canvas": {"width": 512, "height": 768, "neckX": 256, "outfitNeckY": 315, "headNeckBottomY": 340, "targetSoleY": 710},
+  "layerOrderBackToFront": ["aura", "outfit", "head", "compatibleAccessory", "foregroundEffect"],
+  "heads": [
+    {"id":"explorer","name":"Explorer","file":"heads/explorer.webp","suggestedOutfit":"steampunk-explorer"},
+    {"id":"adventurer","name":"Adventurer","file":"heads/adventurer.webp","suggestedOutfit":"royal-red-armour"},
+    {"id":"wizard","name":"Wizard","file":"heads/wizard.webp","suggestedOutfit":"royal-blue-wizard"},
+    {"id":"cat-explorer","name":"Cat Explorer","file":"heads/cat-explorer.webp","suggestedOutfit":"violet-gothic"},
+    {"id":"gamer","name":"Gamer","file":"heads/gamer.webp","suggestedOutfit":"blue-hoodie"},
+    {"id":"fairy","name":"Fairy","file":"heads/fairy.webp","suggestedOutfit":"blue-fairy"},
+    {"id":"ninja","name":"Ninja","file":"heads/ninja.webp","suggestedOutfit":"red-black-ninja"},
+    {"id":"princess","name":"Princess","file":"heads/princess.webp","suggestedOutfit":"celestial-robe"},
+    {"id":"shadow","name":"Shadow","file":"heads/shadow.webp","suggestedOutfit":"starry-wizard"},
+    {"id":"star-mage","name":"Star Mage","file":"heads/star-mage.webp","suggestedOutfit":"celestial-robe"}
+  ],
+  "outfits": [
+    {"id":"school-uniform","name":"School Uniform","file":"outfits/school-uniform.webp"},
+    {"id":"blue-hoodie","name":"Blue Hoodie","file":"outfits/blue-hoodie.webp"},
+    {"id":"steampunk-explorer","name":"Steampunk Explorer","file":"outfits/steampunk-explorer.webp"},
+    {"id":"royal-blue-wizard","name":"Royal Blue Wizard","file":"outfits/royal-blue-wizard.webp"},
+    {"id":"red-black-ninja","name":"Crimson Ninja","file":"outfits/red-black-ninja.webp"},
+    {"id":"royal-red-armour","name":"Royal Crimson","file":"outfits/royal-red-armour.webp"},
+    {"id":"ice-winter","name":"Ice Winter","file":"outfits/ice-winter.webp"},
+    {"id":"cyan-cyberpunk","name":"Cyan Cyberpunk","file":"outfits/cyan-cyberpunk.webp"},
+    {"id":"starry-wizard","name":"Starry Wizard","file":"outfits/starry-wizard.webp"},
+    {"id":"pink-magical-girl","name":"Pink Magical Girl","file":"outfits/pink-magical-girl.webp"},
+    {"id":"violet-gothic","name":"Violet Gothic","file":"outfits/violet-gothic.webp"},
+    {"id":"blue-fairy","name":"Blue Fairy","file":"outfits/blue-fairy.webp"},
+    {"id":"sailor","name":"Sailor","file":"outfits/sailor.webp"},
+    {"id":"red-kimono","name":"Crimson Kimono","file":"outfits/red-kimono.webp"},
+    {"id":"detective","name":"Detective","file":"outfits/detective.webp"},
+    {"id":"silver-knight","name":"Silver Knight","file":"outfits/silver-knight.webp"},
+    {"id":"violet-neon","name":"Violet Neon","file":"outfits/violet-neon.webp"},
+    {"id":"celestial-robe","name":"Celestial Robe","file":"outfits/celestial-robe.webp"}
+  ],
+  "compatibility": {"headOutfit":"all-to-all on the v1 rig", "legacySeparateHairEyesHats":"reference-only; no compatible overlays in v1", "legacyPetsBannersAuras":"reference-only; separate placement outside avatar rig"},
+  "notes": "Suggested outfits are visual direction, not entitlements or price changes. Preserve existing player ownership and catalog IDs via explicit migration mapping."
+}
