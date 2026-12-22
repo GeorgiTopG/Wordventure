@@ -1,3 +1,9 @@
+# Current avatar pack — V4
+
+Use [the V4 guide](v4/README.md) and [catalog](v4/manifest.json). V4 replaces V3 hair and updates male accessory eligibility. Older notes below are archival.
+
+---
+
 # Wordventure — current avatar integration: V3
 
 **Use [v3/README.md](v3/README.md) and [v3/manifest.json](v3/manifest.json) for the latest artwork.**
