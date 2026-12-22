@@ -1,3 +1,15 @@
+# Wordventure — current avatar integration
+
+**Use [v2/README.md](v2/README.md) and [v2/manifest.json](v2/manifest.json) for the new game integration.**
+
+V2 now includes ten male and ten female adventurers, independent hair/eyes/hats, and 18 male plus 18 female outfits. Outfit gender compatibility is mandatory; the old mixed-gender fit previews below are archival geometry tests only.
+
+New preview galleries: [Male roster](v2/previews/male-roster.webp) · [Female roster](v2/previews/female-roster.webp) · [Male wardrobe](v2/previews/male-wardrobe.webp) · [Female wardrobe](v2/previews/female-wardrobe.webp).
+
+---
+
+## Archived v1 handoff (do not use its outfit compatibility rule)
+
 # Wordventure — Avatar art and Claude integration handoff
 
 The original character and wardrobe artwork is preserved byte-for-byte in [reference/original-character-roster.webp](reference/original-character-roster.webp) and [reference/original-wardrobe.webp](reference/original-wardrobe.webp). These are reference sheets, not transparent in-game layers: the original sheet has a baked checkerboard.
